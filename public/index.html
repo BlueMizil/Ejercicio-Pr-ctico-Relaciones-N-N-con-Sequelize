@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Peliculas y Actores - Relacion N-N</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <h1>Peliculas y Actores</h1>
+
+  <section class="formularios">
+    <form id="form-pelicula">
+      <h2>Crear pelicula</h2>
+      <input type="text" id="pelicula-titulo" placeholder="Titulo" required />
+      <input type="number" id="pelicula-anio" placeholder="Año" required />
+      <button type="submit">Crear pelicula</button>
+    </form>
+
+    <form id="form-actor">
+      <h2>Crear actor</h2>
+      <input type="text" id="actor-nombre" placeholder="Nombre" required />
+      <input type="date" id="actor-fecha" required />
+      <button type="submit">Crear actor</button>
+    </form>
+
+    <form id="form-asignar">
+      <h2>Asignar actor a pelicula</h2>
+      <select id="asignar-pelicula"></select>
+      <select id="asignar-actor"></select>
+      <button type="submit">Asignar</button>
+    </form>
+  </section>
+
+  <p id="mensaje"></p>
+
+  <section class="listados">
+    <div>
+      <h2>Peliculas</h2>
+      <ul id="lista-peliculas"></ul>
+    </div>
+    <div>
+      <h2>Actores</h2>
+      <ul id="lista-actores"></ul>
+    </div>
+  </section>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
